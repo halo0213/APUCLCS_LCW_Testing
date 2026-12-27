@@ -1,6 +1,6 @@
 {
   "site": "halo0213/APUCLCS_LCW_Testing",
-  "version": 1,
+  "version": 2,
   "files": {
     ".nojekyll": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
     "site-data.js": "05ed7cdb48b6febab7765007825b81aeaa7ca79f",
@@ -98,8 +98,8 @@
     "assets/footer_bg-DWhyZI2O.webp": "d91abdbc66437089e5f7873c0314256d67e4ef05",
     "assets/gold-BDd1V1Vv.webp": "70e3dd3f14b886000fd0da625582bd92620c120f",
     "assets/icons-CA_ksSP8.js": "f5edc3ad31e19177476622f76656dbf225cb773d",
-    "assets/index-ChgDdjJv.js": "2f5cb28e4fdd2cd5ed082b4f05c770189f8a9bee",
-    "assets/index-D779oGxO.css": "5616654d6be7d05759913c6d786a7f5b065b903b",
+    "assets/index-BEcXHN4S.js": "6ba5fcc6460da7a07fad5e9478d35ef72d5946f5",
+    "assets/index-tfR1UBlK.css": "98b35cad0fc9aef43563dde14b3599b3721fb8ef",
     "assets/inkTeamEventTrailerBg-BErEbvoA.webp": "860c7d35c1c9f779ad077f5f9e5cfb144bed8b9e",
     "assets/inkTeamEventTrailerInnerBg-VZoVqt-j.webp": "2bcc364c4992f06d21a0643855e03b44b667f157",
     "assets/ink_card_bg-CcrBzju3.png": "4d15eac96d9fb0af5a6064471280de3d57acbc83",
@@ -188,7 +188,7 @@
     "hall_of_honor_title_bg.png": "f23ddec3a2a9f8b64d32e0a5f78c03a843a212ec",
     "icons.svg": "e9522193d9f796a9748e9ad8c952a5df73c87db9",
     "imperial-dragon.webp": "0b032ecaee8145cc9442670c2826f36268ea17a4",
-    "index.html": "a9603eda7c80e9c0430361e8ba9c867cd730f48b",
+    "index.html": "f10fd248d1a16c89b59ac2364868af1911af38d3",
     "location_bg.webp": "583276637719b0a58c9070cea602e5695e9506d7",
     "logo/apu_logo.webp": "1499b5224f39c695c835cf97a5ff5a0c58c3d182",
     "logo/clcs_logo.webp": "8eb2f13f29a764d1059c4025c2d33593a50e73b7",
